@@ -1,3 +1,11 @@
-<<<<<<< HEAD
-=======
->>>>>>> origin/main
+---
+title: "SafeAPI - Real-Time API Security Monitor"
+emoji: 🛡️
+colorFrom: blue
+colorTo: indigo
+sdk: streamlit
+sdk_version: "1.37.0"
+app_file: app.py
+pinned: false
+license: apache-2.0
+---
